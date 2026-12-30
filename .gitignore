@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+WorkflowSDK/
+*.dmg
+*.pkg
+*.app/
+*.appex/
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.srt
+*.fcpxml
+*.fcpxmld/
+.DS_Store
